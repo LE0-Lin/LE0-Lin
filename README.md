@@ -84,7 +84,12 @@ An interactive codebase walkthrough application that traces end-to-end features 
 </p>
 
 <p align="center">
-  <a href="https://ghfind.com/u/le0-lin?ref=badge"><img src="https://ghfind.com/api/card/le0-lin?theme=dark&variant=contrib" alt="GitHub Roast" width="600" /></a>
+  <a href="https://ghfind.com/u/le0-lin?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/le0-lin?theme=dark&amp;variant=contrib" />
+      <img src="https://ghfind.com/api/card/le0-lin?theme=light&amp;variant=contrib" alt="GitHub Roast" width="600" />
+    </picture>
+  </a>
 </p>
 
 ## Activity
@@ -97,6 +102,6 @@ An interactive codebase walkthrough application that traces end-to-end features 
 
 ## About
 
-I am a Computer Science undergraduate at **Southwest University**, preparing for graduate study in the United States. My focus is the software engineering around AI rather than model training: agent orchestration, tool use, context handling, model and API integration, evaluation, backend systems, data workflows, and production infrastructure.
+I am a Computer Science undergraduate at **Southwest University**, preparing for graduate study in the United States. My focus lies in turning frontier models into reliable software systems: agent orchestration, tool use, context handling, model and API integration, evaluation, backend systems, data workflows, and production infrastructure.
 
 For conventional SDE work, I build backend and full-stack systems with Java/Spring, Python, TypeScript/React, SQL databases, Docker, automated testing, and CI/CD. Beyond the work shown publicly here, I have built Java backend, AI-agent, and database-backed full-stack systems in private and academic settings. I am comfortable moving between the emerging agent stack and established software stacks—turning ambiguous product requirements into software that can be tested, maintained, and shipped.
