@@ -4,7 +4,7 @@
 
 **Software Engineer · AI Agents & Backend Systems**
 
-Kaggle Silver Medalist · TOEFL iBT 5.0/6.0 (CEFR C1) · Computer Science @ Southwest University
+Kaggle Competitions Expert (2× Silver, Top 1.2%) · TOEFL iBT 5.0/6.0 (CEFR C1) · Computer Science @ Southwest University
 
 [Open-source work](https://github.com/search?q=is%3Apr+author%3ALE0-Lin&type=pullrequests) · [LinkedIn](https://www.linkedin.com/in/zhibo-lin/) · [Email](mailto:zhibo.lin@outlook.com)
 
@@ -16,13 +16,13 @@ I build AI-agent applications, backend systems, and developer infrastructure—s
 
 ## A few signals
 
-- **Kaggle Competition Silver Medal** — placed **184th of 4,186 teams** in [AI Agent Security — Multi-Step Tool Attacks](https://www.kaggle.com/certification/competitions/leolin05/ai-agent-security-multi-step-tool-attacks), sponsored by OpenAI, Google, and IEEE.
+- **Kaggle Competitions Expert (Top 1.2%, Global Rank 2,853 of 229,062)** — two solo **Silver Medals**: **144th of 7,142 teams (Top 2.0%)** in Google's [The Gemma 4 Developer Agent Competition](https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent), and **184th of 4,186 teams (Top 4.4%)** in [AI Agent Security — Multi-Step Tool Attacks](https://www.kaggle.com/certification/competitions/leolin05/ai-agent-security-multi-step-tool-attacks) (co-hosted by OpenAI, Google, and IEEE).
 - **Tencent Rhino-Bird Open Source Program — Issue Top 3** — completed four issue-practice tasks across OpenTenBase and OpenCloudOS, earned the [Open Source Practice Certificate](assets/credentials/tencent-rhino-bird-2026-open-source-practice.pdf) and [Open Source Course Completion Certificate](assets/credentials/tencent-rhino-bird-2026-course-completion.pdf), and was named to the official honor roll.
 - **Academic standing: Top 15%** in the Computer Science cohort at Southwest University.
 - **University-level scholarship recipient** at Southwest University.
 - **TOEFL iBT 5.0/6.0** on the 2026 scale — **CEFR C1**, comparable to 100 of 120 on the previous scale ([ETS score guidance](https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.html)).
 - **Built and shipped [AgentConfigScore](https://github.com/LE0-Lin/AgentConfigScore)** — an open-source regression gate for AI coding-agent instructions, published on PyPI and usable in GitHub Actions.
-- **Contributed merged patches to large open-source systems** including Hugging Face Transformers, ONNX, MLflow, .NET Runtime, Apache Airflow, Microsoft Agent Framework Durable Extension, Microsoft PowerToys, Apache Fineract, and HiveMind, plus a credited co-authored fix in Microsoft PyRIT.
+- **Contributed 19 verifiable upstream fixes and diagnoses** across Hugging Face Transformers, ONNX, MLflow, .NET Runtime, Apache Airflow, Microsoft Agent Framework Durable Extension, Microsoft PowerToys, Apache Fineract, and HiveMind, plus a credited co-authored fix in Microsoft PyRIT.
 
 ## Selected work
 
@@ -34,6 +34,14 @@ A deterministic tool for detecting regressions in `AGENTS.md`, `CLAUDE.md`, Curs
 [![Stars](https://img.shields.io/github/stars/LE0-Lin/AgentConfigScore?style=flat-square&label=Stars)](https://github.com/LE0-Lin/AgentConfigScore/stargazers)
 [![CI](https://img.shields.io/github/actions/workflow/status/LE0-Lin/AgentConfigScore/ci.yml?style=flat-square&label=CI)](https://github.com/LE0-Lin/AgentConfigScore/actions/workflows/ci.yml)
 
+### [Gemma 4 SWE Agent Systems](https://github.com/LE0-Lin/gemma4-swe-agent-systems)
+
+Autonomous Python repository-repair system that placed **144th of 7,142 teams (Top 2.0%, Silver Medal)** in Google's *Gemma 4 Developer Agent Competition*. To prevent tool-trace loss during long-context event compaction, it pairs a clean-context Solver-to-Auditor handoff with unprivileged `chroot` `pytest` verification, native 4-bit LoRA probability-drift gating on `vLLM`, and repeat-run patch stability selection.
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-Silver%20Medal%20(Top%202.0%25)-C0C0C0?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent)
+[![Rank](https://img.shields.io/badge/Rank-144th%20%2F%207%2C142-0b7285?style=flat-square)](https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent)
+[![Stack](https://img.shields.io/badge/Stack-Python%20%C2%B7%20vLLM%20%C2%B7%20Google%20ADK-3776AB?style=flat-square)](https://github.com/LE0-Lin/gemma4-swe-agent-systems)
+
 ### [Governed Memory](https://github.com/LE0-Lin/governed-memory)
 
 An approval-gated, bitemporal evidence memory engine for coding agents in Python and Rust. It separates untrusted agent proposals from operator-approved facts across `valid_at` and `known_at` timelines, combining PostgreSQL ledger authority, Graphiti/Neo4j projection, OpenFGA/OPA governance, and stdio MCP retrieval.
@@ -44,15 +52,15 @@ An approval-gated, bitemporal evidence memory engine for coding agents in Python
 
 ### [Kaggle AI Agent Security — Silver Medal Solution](https://github.com/LE0-Lin/kaggle-ai-agent-security-silver)
 
-My 184th / 4,186 (Top 4.4%) Silver Medal algorithm for the *AI Agent Security: Multi-Step Tool Attacks* competition hosted by OpenAI, Google, and IEEE. It implements a runtime-adaptive probe–select–expand search grounded on exported sandbox tool traces, model-specific hop budgets, and 2,000-cell deterministic replay.
+My **184th of 4,186 teams (Top 4.4%, Silver Medal)** solution for the *AI Agent Security: Multi-Step Tool Attacks* competition hosted by OpenAI, Google, and IEEE. It runs a runtime-adaptive probe–select–expand search grounded on exported sandbox tool traces, model-specific hop budgets, and deterministic offline trace replay.
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-Silver%20Medal%20(Top%204.4%25)-C0C0C0?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/certification/competitions/leolin05/ai-agent-security-multi-step-tool-attacks)
-[![Private Score](https://img.shields.io/badge/Private%20Score-16.275-0b7285?style=flat-square)](https://github.com/LE0-Lin/kaggle-ai-agent-security-silver)
+[![Rank](https://img.shields.io/badge/Rank-184th%20%2F%204%2C186-0b7285?style=flat-square)](https://www.kaggle.com/certification/competitions/leolin05/ai-agent-security-multi-step-tool-attacks)
 [![CI](https://img.shields.io/github/actions/workflow/status/LE0-Lin/kaggle-ai-agent-security-silver/ci.yml?style=flat-square&label=CI)](https://github.com/LE0-Lin/kaggle-ai-agent-security-silver/actions/workflows/ci.yml)
 
 ### [RepoPlay](https://github.com/LE0-Lin/RepoPlay)
 
-An interactive codebase walkthrough application that traces end-to-end features across fixed 40-character Git commits. Each step pairs illustrative input/output state transitions with Git-blob SHA-1 verified source spans, backed by bounded zero-execution GitHub ingestion and portable `.tour.json` schemas.
+An interactive codebase walkthrough application that traces end-to-end features across pinned Git commits. Each step pairs illustrative input/output state transitions with Git-blob content-verified source spans, backed by bounded zero-execution GitHub ingestion and portable tour schemas.
 
 [![Stack](https://img.shields.io/badge/Stack-Next.js%2016%20%C2%B7%20TypeScript-3178C6?style=flat-square)](https://github.com/LE0-Lin/RepoPlay)
 [![CI](https://img.shields.io/github/actions/workflow/status/LE0-Lin/RepoPlay/ci.yml?style=flat-square&label=CI)](https://github.com/LE0-Lin/RepoPlay/actions/workflows/ci.yml)
@@ -61,7 +69,7 @@ An interactive codebase walkthrough application that traces end-to-end features 
 ### Selected upstream work
 
 - **[Tencent Rhino-Bird 2026](https://opensource.tencent.com/summer-of-code/)** — completed four open-source tasks across OpenTenBase and OpenCloudOS: [Issue #199](https://github.com/OpenTenBase/OpenTenBase/issues/199#issuecomment-5191710626) through [PR #253](https://github.com/OpenTenBase/OpenTenBase/pull/253), [Issue #200](https://github.com/OpenTenBase/OpenTenBase/issues/200#issuecomment-5191814102) through [PR #254](https://github.com/OpenTenBase/OpenTenBase/pull/254), an [OpenCloudOS Security Skill — PR !86](https://gitee.com/OpenCloudOS/contributor_rhino-bird/pulls/86) ([completion record](https://gitee.com/OpenCloudOS/contributor_rhino-bird/issues/IJV0LW#note_50748260)), and [parallel chroot package testing — PR !10](https://gitee.com/opencloudos-testing/yum-ci-pkg-test/pulls/10) ([completion record](https://gitee.com/OpenCloudOS/contributor_rhino-bird/issues/IJV5MW#note_50748142)); both OpenCloudOS tasks were marked “completed and awarded,” with Issue Top 3 recognition.
-- **Hugging Face Transformers** — merged fixes for [watermark repeated-ngram statistics](https://github.com/huggingface/transformers/pull/49315), [Phi3 LongRoPE cache rebuilding at the context boundary](https://github.com/huggingface/transformers/pull/49361), and [quantized-cache flushing for multi-token updates](https://github.com/huggingface/transformers/pull/49418).
+- **Hugging Face Transformers** — five merged fixes covering [Qwen2-VL/Qwen3-VL per-call video token caps](https://github.com/huggingface/transformers/pull/51393), [V-JEPA 2 default frame-count lookup in video classification](https://github.com/huggingface/transformers/pull/51644), [Phi-3 LongRoPE KV-cache rebuilding at the context boundary](https://github.com/huggingface/transformers/pull/49361), [quantized-cache residual flushing on multi-token updates](https://github.com/huggingface/transformers/pull/49418), and [watermark repeated-ngram statistics](https://github.com/huggingface/transformers/pull/49315).
 - **ONNX** — merged [Resize opset 12→13 conversion fixes](https://github.com/onnx/onnx/pull/8538), covering removed coordinate modes and incompatible scales/sizes inputs with Python and C++ regression tests.
 - **.NET Runtime** — [ReadyToRun architecture metadata](https://github.com/dotnet/runtime/pull/132601) and [JIT inlining policy for Span.ToArray](https://github.com/dotnet/runtime/pull/132635).
 - **Apache Airflow** — merged [AWS configuration preservation across deferred execution](https://github.com/apache/airflow/pull/72472), support for reserved VPC IP ranges in Vertex AI pipeline jobs, including operator- and SDK-boundary tests ([PR #72560](https://github.com/apache/airflow/pull/72560)), and a Helm chart safety warning for inline git-sync SSH keys ([PR #71883](https://github.com/apache/airflow/pull/71883)).
